@@ -1,14 +1,4 @@
-# Team members
 
-| Full Name           | ID         |
-|-------------------- |------------|
-| Abubeker Juhar      | UGR/3857/15|
-| Blen Berhanu        | UGR/8682/15|
-| Eyerusalem Geremew  | UGR/2359/15|
-| Nahom Zenebe        | UGR/0216/15|
-| Samuel Teferi       | UGR/1535/15|
-
----
 
 # Project Proposal: Smart Event & Ticket Management Platform
 
