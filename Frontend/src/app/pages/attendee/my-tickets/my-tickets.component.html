@@ -1,0 +1,21 @@
+<div class="page">
+    <div class="card">
+      <h2>My Tickets</h2>
+  
+      <table>
+        <tr>
+          <th>Event</th>
+          <th>Status</th>
+          <th></th>
+        </tr>
+        <tr *ngFor="let t of tickets">
+          <td>{{ t.event }}</td>
+          <td>{{ t.status }}</td>
+          <td>
+            <button (click)="viewTicket(t.id)">View QR</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  
